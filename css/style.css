@@ -247,3 +247,22 @@ section>.lead-dark,section>.preview{margin-left:max(0px,calc((100% - var(--wrap)
 .gift h2{margin-bottom:1rem}
 .btn-small{white-space:nowrap}
 @media (max-width:480px){.brand{font-size:1rem}.brand img{width:34px;height:34px}}
+
+/* ---------- version téléphone : l'affiche d'abord, peu de texte ---------- */
+.youth-panel{background:radial-gradient(circle at 50% 120%,var(--cyan) 0 22%,transparent 23%),linear-gradient(180deg,var(--wine-600),var(--wine-800))}
+@media (max-width:860px){
+  .hero{padding-top:1rem;gap:1.5rem}
+  .hero-poster{order:-1}
+  .hero-poster img{width:100%;max-width:460px;transform:none;animation:none;border-radius:8px;box-shadow:0 16px 36px rgba(0,0,0,.4)}
+  /* l'affiche contient déjà le titre : on le garde pour les lecteurs d'écran seulement */
+  .church,.title{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .lead{font-size:1.02rem;margin:0 0 1rem;max-width:none}
+  .when{margin-bottom:1.1rem;gap:.3rem}
+  .when div{gap:.6rem}
+  .when dt,.when dd{font-size:.86rem;line-height:1.35}
+  .when dt{min-width:3.9rem}
+  .hide-m{display:none}
+  .countdown b{font-size:1.7rem}
+  .cta-row .btn{flex:1 1 auto}
+}
+@media (max-width:480px){.when dt,.when dd{font-size:.82rem}.when dt{min-width:3.6rem}}

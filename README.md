@@ -20,7 +20,7 @@ index.html                  la page
 css/style.css               le design
 js/config.js                À MODIFIER : date, adresse, contacts, lien du Google Sheet, référents, message de partage
 js/main.js                  compte à rebours, formulaires, partage, agenda
-assets/img/                 affiche, logo, photos
+assets/img/                 affiche, logo, photos (ajoutez concours.jpg et jeunesse.jpg ici)
 assets/video/               les 2 vidéos d'invitation
 favicon.png  .nojekyll  README.md
 ```
@@ -114,20 +114,28 @@ Rappel : un ancien prépare le cadeau d'un seul nouveau. Les organisateurs conta
 - Le bouton « Partager l'affiche » envoie l'image depuis un téléphone. Sur ordinateur, « Télécharger l'affiche » l'enregistre.
 - Demandez aux anciens de relayer le lien à leurs contacts nouveaux : c'est le moyen le plus efficace.
 
+## Ajouter les photos du concours et de la jeunesse
+
+1. Renommez votre photo de nourriture en `concours.jpg` et celle de la jeunesse en `jeunesse.jpg` (format JPG, idéalement moins de 500 Ko chacune).
+2. Sur GitHub : ouvrez le dossier `assets/img`, **Add file > Upload files**, déposez les deux fichiers, **Commit changes**.
+3. Rechargez le site dans 1 à 2 minutes : les photos remplacent d'elles-mêmes les visuels de remplacement. Rien d'autre à modifier.
+
 ## Modifier le contenu
 
 | Je veux changer... | Où |
 |---|---|
 | Date, heure, compte à rebours | `js/config.js` : `debut` et `fin` |
-| Date ou heure du culte du dimanche | `js/config.js` : `dimanche` (la date) |
+| Heure du culte du dimanche (10h) | `js/config.js` : `dimanche` (date et heure), et les textes « dès 10h » dans `index.html` |
 | Adresse, numéros WhatsApp | `js/config.js` |
 | Liens Facebook, Instagram, TikTok | `js/config.js` : `reseaux` (vide = masqué) |
-| Référents par école | `js/config.js` : `etablissements` |
+| Textes « un référent sera là » par école | `js/config.js` : `etablissements` |
 | Message de partage | `js/config.js` : `messageInvitation` |
 | Textes du programme, de la section cadeau, FAQ | `index.html` |
 | Options « ancien depuis » | `index.html`, liste `<select id="a-anc">` |
 | Couleurs | `css/style.css`, en haut (`:root`) |
 | Photos | remplacez les fichiers de `assets/img/` en gardant les noms |
+| **Photo de nourriture** (concours culinaire) | ajoutez un fichier `assets/img/concours.jpg` : elle remplace automatiquement le visuel « Équipe A contre Équipe B » |
+| **Photo de la jeunesse** | ajoutez un fichier `assets/img/jeunesse.jpg` : elle remplace automatiquement le visuel « Jeunesse » |
 
 Pour modifier un fichier sur GitHub sans rien installer : ouvrez-le dans le dépôt, clic sur le crayon, modifiez, **Commit changes**.
 

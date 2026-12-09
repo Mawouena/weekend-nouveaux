@@ -25,6 +25,17 @@
   }
   tick(); setInterval(tick, 1000);
 
+  /* ---------- Photos facultatives : si le fichier existe, il remplace le visuel de remplacement ---------- */
+  $$("[data-photo]").forEach(function (el) {
+    var img = new Image();
+    img.onload = function () {
+      img.alt = el.getAttribute("data-alt") || ""; img.loading = "lazy";
+      img.width = img.naturalWidth; img.height = img.naturalHeight;
+      el.replaceWith(img);
+    };
+    img.src = el.getAttribute("data-photo");
+  });
+
   /* ---------- Contenu issu de la configuration ---------- */
   $("adresse").textContent = C.lieu.adresse;
   $("foot-addr").textContent = C.lieu.adresse;
@@ -45,7 +56,7 @@
     var li = document.createElement("li");
     var b = document.createElement("b"); b.textContent = e.nom; li.appendChild(b);
     if (e.detail) { var d = document.createElement("span"); d.textContent = e.detail; li.appendChild(d); }
-    if (e.referent) { var r = document.createElement("em"); r.textContent = "Référent·e : " + e.referent; li.appendChild(r); }
+    if (e.referent) { var r = document.createElement("em"); r.textContent = e.referent; li.appendChild(r); }
     list.appendChild(li);
     var o = document.createElement("option"); o.value = e.nom; dl.appendChild(o);
   });
@@ -107,9 +118,9 @@
     var ev = ["BEGIN:VEVENT", "UID:wn-samedi-2026@eeamk", "DTSTAMP:" + f(new Date()), "DTSTART:" + f(debut), "DTEND:" + f(fin),
       "SUMMARY:Weekend des Nouveaux", "LOCATION:" + loc, "DESCRIPTION:Concours culinaire\\, ateliers\\, jeux\\, prestations et rencontres.", "END:VEVENT"];
     if (avecDimanche && C.dimanche) {
-      var d = C.dimanche.date.replace(/-/g, ""), nxt = new Date(C.dimanche.date + "T00:00:00Z"); nxt.setUTCDate(nxt.getUTCDate() + 1);
-      ev = ev.concat(["BEGIN:VEVENT", "UID:wn-dimanche-2026@eeamk", "DTSTAMP:" + f(new Date()), "DTSTART;VALUE=DATE:" + d,
-        "DTEND;VALUE=DATE:" + nxt.toISOString().slice(0, 10).replace(/-/g, ""), "SUMMARY:Culte et remise des cadeaux", "LOCATION:" + loc, "END:VEVENT"]);
+      var ds = new Date(C.dimanche.debut), de = new Date(ds.getTime() + 2 * 3600000);
+      ev = ev.concat(["BEGIN:VEVENT", "UID:wn-dimanche-2026@eeamk", "DTSTAMP:" + f(new Date()), "DTSTART:" + f(ds),
+        "DTEND:" + f(de), "SUMMARY:Culte, remise de prix et cadeaux", "LOCATION:" + loc, "END:VEVENT"]);
     }
     var txt = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Weekend des Nouveaux//FR"].concat(ev, ["END:VCALENDAR"]).join("\r\n");
     var a = document.createElement("a");
@@ -170,8 +181,8 @@
     var t = "On t’attend samedi 12 décembre dès 13h00, au 32 rue Mohamed El Amraoui.";
     if (v.cadeau === "Oui") {
       t += v.dimanche === "Oui"
-        ? " Tu es sur la liste pour recevoir un cadeau préparé par un ancien, remis dimanche 13 décembre au culte."
-        : " Tu es sur la liste des cadeaux : viens au culte du dimanche 13 décembre pour le recevoir.";
+        ? " Tu es sur la liste pour un cadeau préparé par un ancien : remise éventuelle dimanche 13 décembre, au culte dès 10h."
+        : " Tu es sur la liste des cadeaux : viens au culte du dimanche 13 décembre, dès 10h.";
     }
     return t;
   }
