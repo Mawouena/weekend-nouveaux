@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekend des Nouveaux&nbsp;: samedi 12 décembre à Kénitra</title>
+<meta name="description" content="Tu viens d’arriver à Kénitra&nbsp;? Rejoins-nous samedi 12 décembre dès 13h00 : concours culinaire, ateliers, jeux et rencontres. Confirme ta présence en 1 minute.">
+<meta property="og:title" content="Weekend des Nouveaux&nbsp;: samedi 12 décembre à Kénitra">
+<meta property="og:description" content="Concours culinaire, ateliers, jeux et rencontres. Confirme ta présence en 1 minute.">
+<meta property="og:image" content="assets/img/affiche.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#5c0f1f">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#accueil" aria-label="Weekend des Nouveaux, retour en haut">
+    <img src="assets/img/logo.png" alt="" width="40" height="40">
+    <span>Weekend des Nouveaux</span>
+  </a>
+  <nav aria-label="Navigation principale">
+    <a href="#programme">Programme</a>
+    <a href="#cadeau">Cadeau</a>
+    <a href="#infos">Infos pratiques</a>
+    <a href="#questions">Questions</a>
+  </nav>
+  <a class="btn btn-small" href="#confirmer">Je viens</a>
+</header>
+
+<main id="accueil">
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="hero-text">
+    <p class="church">Église Évangélique au Maroc, paroisse de Kénitra</p>
+    <h1 class="title" aria-label="Weekend des Nouveaux">
+      <span class="t-week">Weekend</span>
+      <span class="t-des">Des</span>
+      <span class="t-new">Nouveaux</span>
+    </h1>
+    <p class="lead">Tu viens d’arriver à Kénitra&nbsp;? Une après-midi pour rencontrer du monde, manger ensemble et trouver tes repères. On t’attend.</p>
+
+    <dl class="when">
+      <div><dt>Quand</dt><dd>Samedi 12 décembre, dès 13h00</dd></div>
+      <div><dt>Où</dt><dd>32 rue Mohamed El Amraoui</dd></div>
+      <div><dt>Dimanche</dt><dd>Culte et remise des cadeaux</dd></div>
+    </dl>
+
+    <div class="countdown" id="countdown" role="timer" aria-live="off">
+      <div><b id="cd-d">--</b><span>jours</span></div>
+      <div><b id="cd-h">--</b><span>heures</span></div>
+      <div><b id="cd-m">--</b><span>minutes</span></div>
+      <div><b id="cd-s">--</b><span>secondes</span></div>
+    </div>
+    <p class="cd-note" id="cd-note"></p>
+
+    <div class="cta-row">
+      <a class="btn" href="#confirmer">Confirmer ma présence</a>
+      <a class="btn btn-ghost" href="#programme">Voir le programme</a>
+      <button class="btn btn-ghost" type="button" data-share>Inviter un ami</button>
+    </div>
+  </div>
+
+  <figure class="hero-poster">
+    <img src="assets/img/affiche.jpg" width="1200" height="1200" alt="Affiche du Weekend des Nouveaux&nbsp;: samedi 12 décembre à partir de 13h00, avec concours culinaire, atelier thématique, jeux, détente, networking time et lancement des activités de la jeunesse.">
+  </figure>
+</section>
+
+<!-- ================= POURQUOI ================= -->
+<section class="why">
+  <div class="why-grid">
+    <div>
+      <h2>Nouvelle ville, nouveaux visages. Tu n’as pas à chercher seul·e.</h2>
+      <p class="muted">Chaque année, nous accueillons celles et ceux qui viennent d’arriver à Kénitra&nbsp;: étudiants, stagiaires, familles. Cette rencontre est ouverte à toutes et à tous, sans distinction, dans le respect des origines, des convictions et des croyances de chacun.</p>
+    </div>
+    <ul class="why-list">
+      <li><strong>Rencontrer.</strong> Des étudiants et des nouveaux arrivants de nombreux pays, dans une ambiance détendue.</li>
+      <li><strong>Te repérer.</strong> Des ateliers sur l’intégration au Maroc et sur les opportunités pour les étudiants.</li>
+      <li><strong>Te régaler et participer.</strong> Un concours culinaire, un atelier créatif, des jeux et un repas partagé.</li>
+    </ul>
+  </div>
+  <figure class="team">
+    <img src="assets/img/equipe.jpg" width="605" height="388" alt="Une partie de l’équipe de la paroisse qui t’accueillera, souriante.">
+    <figcaption>Une partie de l’équipe qui t’accueille.</figcaption>
+  </figure>
+</section>
+
+<!-- ================= VIDEOS ================= -->
+<section class="videos" aria-labelledby="t-videos">
+  <h2 id="t-videos">Ils t’invitent eux-mêmes</h2>
+  <p class="muted">Quelques membres de la paroisse te disent pourquoi il faut venir.</p>
+  <div class="video-row">
+    <video controls preload="none" playsinline poster="assets/img/poster-1.jpg" class="v-portrait">
+      <source src="assets/video/invitation-1.mp4" type="video/mp4">
+      Ton navigateur ne peut pas lire cette vidéo.
+    </video>
+    <video controls preload="none" playsinline poster="assets/img/poster-2.jpg" class="v-wide">
+      <source src="assets/video/invitation-2.mp4" type="video/mp4">
+      Ton navigateur ne peut pas lire cette vidéo.
+    </video>
+  </div>
+</section>
+
+<!-- ================= PROGRAMME ================= -->
+<section class="program" id="programme" aria-labelledby="t-prog">
+  <div class="section-head">
+    <h2 id="t-prog">Au programme, samedi 12 décembre</h2>
+    <p class="muted">De 13h00 à 17h30. Les horaires précis de chaque moment seront confirmés avant le jour J. Le lendemain, dimanche 13 décembre, on se retrouve au culte pour la remise des cadeaux.</p>
+  </div>
+
+  <article class="slot">
+    <div class="slot-body">
+      <h3>Accueil, jeux et networking time</h3>
+      <p>Tu arrives, on te souhaite la bienvenue, et on prend le temps de faire connaissance autour de jeux et de discussions libres. Aucun besoin de connaître qui que ce soit.</p>
+    </div>
+    <img src="assets/img/table.jpg" width="660" height="1173" loading="lazy" alt="Des jeunes en t-shirts orange s’amusent autour d’une table en plein air.">
+  </article>
+
+  <article class="slot flip stage-slot">
+    <div class="slot-body">
+      <h3>Prestations</h3>
+      <p>Des prestations préparées par des membres de la paroisse pour t’accueillir. Un moment pour s’asseoir, regarder et applaudir.</p>
+    </div>
+    <div class="stage" aria-hidden="true"><span>Sur scène</span></div>
+  </article>
+
+  <article class="slot">
+    <div class="slot-body">
+      <h3>Atelier thématique</h3>
+      <p>Un temps pour parler d’intégration au Maroc et des opportunités offertes aux étudiants et aux nouveaux arrivants. On échange en petit groupe, on pose ses questions.</p>
+      <p class="small">Des référents de ton établissement sont là pour t’orienter.</p>
+    </div>
+    <img src="assets/img/atelier.jpg" width="1000" height="1000" loading="lazy" alt="Un groupe assis en cercle dans une salle de classe, en pleine discussion.">
+  </article>
+
+  <article class="slot flip versus-slot">
+    <div class="slot-body">
+      <h3>Concours culinaire&nbsp;: le Riz Jollof</h3>
+      <p>Les sœurs contre les frères, avec exactement les mêmes ingrédients. Chaque équipe prépare son riz Jollof, un jury de 4 personnes goûte à l’aveugle, et un seul groupe repart avec le prix. Viens encourager ton équipe préférée.</p>
+    </div>
+    <div class="versus" aria-hidden="true">
+      <span class="v-sisters">Sœurs</span>
+      <span class="v-vs">contre</span>
+      <span class="v-brothers">Frères</span>
+    </div>
+  </article>
+
+  <article class="slot">
+    <div class="slot-body">
+      <h3>Atelier bricolage</h3>
+      <p>Colle, ciseaux, papier et couleurs. On crée ensemble, on échange, et on repart avec quelque chose de fait de ses mains.</p>
+    </div>
+    <img src="assets/img/bricolage.jpg" width="736" height="981" loading="lazy" alt="Des étudiants assis sur la pelouse peignent des sacs en tissu.">
+  </article>
+
+  <article class="slot flip">
+    <div class="slot-body">
+      <h3>Repas partagé</h3>
+      <p>Riz cassé aux petits pois, accompagné d’ailes de poulet fumées. On mange tous ensemble avant de continuer.</p>
+      <p class="small">Une allergie ou un régime particulier&nbsp;? Dis-le-nous dans le formulaire.</p>
+    </div>
+    <img src="assets/img/mains.jpg" width="720" height="1280" loading="lazy" alt="Vue d’en bas d’un groupe de jeunes dont les mains se rejoignent au centre, vers le ciel.">
+  </article>
+
+  <div class="youth">
+    <h3>Lancement des activités de la jeunesse</h3>
+    <p>Pour finir, on te présente ce qui se vivra toute l’année&nbsp;: rencontres, sorties, ateliers. Tu choisis ce qui te donne envie de continuer.</p>
+  </div>
+</section>
+
+<!-- ================= CADEAU ================= -->
+<section class="gift" id="cadeau" aria-labelledby="t-gift">
+  <div class="gift-grid">
+    <div>
+      <h2 id="t-gift">Un ancien prépare un cadeau pour toi</h2>
+      <p>Pour ton arrivée, un ancien de la paroisse te prépare un cadeau. C’est un binôme : un ancien, un nouveau. Le cadeau t’est remis le dimanche 13 décembre, au culte.</p>
+      <ol class="steps">
+        <li>Le nouveau confirme sa présence et dit qu’il veut un cadeau.</li>
+        <li>Un ancien de l’EEAMK s’inscrit pour préparer un cadeau.</li>
+        <li>Les organisateurs forment les binômes.</li>
+        <li>Le dimanche, au culte, le cadeau est remis.</li>
+      </ol>
+      <p class="small">L’Église peut aider à financer le cadeau : l’ancien coche « subvention » dans son formulaire.</p>
+      <div class="cta-row">
+        <a class="btn" href="#tab-nouveau" data-tab="nouveau">Je suis nouveau, je veux un cadeau</a>
+        <a class="btn btn-ghost" href="#tab-ancien" data-tab="ancien">Je suis ancien, je prépare un cadeau</a>
+      </div>
+    </div>
+    <svg class="binome" viewBox="0 0 440 280" role="img" aria-label="Schéma : un ancien offre un cadeau à un nouveau">
+      <circle cx="80" cy="140" r="64" fill="#7a1427"/>
+      <circle cx="360" cy="140" r="64" fill="#19c3dd"/>
+      <text x="80" y="148" text-anchor="middle" fill="#fff" font-family="Baloo 2,sans-serif" font-weight="800" font-size="24">Ancien</text>
+      <text x="360" y="148" text-anchor="middle" fill="#2a0710" font-family="Baloo 2,sans-serif" font-weight="800" font-size="24">Nouveau</text>
+      <path d="M150 140 H290" stroke="#5c0f1f" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round"/>
+      <g transform="translate(190 96)">
+        <rect x="0" y="22" width="60" height="44" rx="5" fill="#fff" stroke="#5c0f1f" stroke-width="3"/>
+        <rect x="-4" y="12" width="68" height="16" rx="4" fill="#fff" stroke="#5c0f1f" stroke-width="3"/>
+        <path d="M30 12 V66" stroke="#19c3dd" stroke-width="8"/>
+        <path d="M30 12 C18 -6 4 2 14 10 M30 12 C42 -6 56 2 46 10" fill="none" stroke="#5c0f1f" stroke-width="3" stroke-linecap="round"/>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<!-- ================= ETABLISSEMENTS ================= -->
+<section class="schools" aria-labelledby="t-school">
+  <h2 id="t-school">Étudiant·e au campus de Kénitra&nbsp;? Quelqu’un de ton école est là.</h2>
+  <p class="muted">Pour les ateliers, chaque établissement a un référent à qui tu peux parler.</p>
+  <ul class="school-list" id="school-list"></ul>
+</section>
+
+<!-- ================= INFOS ================= -->
+<section class="infos" id="infos" aria-labelledby="t-infos">
+  <div class="infos-text">
+    <h2 id="t-infos">Infos pratiques</h2>
+    <dl class="facts">
+      <div><dt>Date</dt><dd>Samedi 12 décembre 2026</dd></div>
+      <div><dt>Horaires</dt><dd>De 13h00 à 17h30</dd></div>
+      <div><dt>Dimanche</dt><dd>Culte du 13 décembre et remise des cadeaux</dd></div>
+      <div><dt>Lieu</dt><dd>Église Évangélique au Maroc, <span id="adresse">32 rue Mohamed El Amraoui, Kénitra</span></dd></div>
+      <div><dt>Contact</dt><dd id="contacts"></dd></div>
+    </dl>
+    <div class="cta-row">
+      <a class="btn" id="itineraire" href="https://www.google.com/maps/search/?api=1&amp;query=32+rue+Mohamed+El+Amraoui+K%C3%A9nitra" target="_blank" rel="noopener">Ouvrir l’itinéraire</a>
+      <button class="btn btn-ghost" type="button" data-share>Inviter un ami</button>
+    </div>
+  </div>
+  <div class="map">
+    <iframe title="Carte&nbsp;: 32 rue Mohamed El Amraoui, Kénitra" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+      src="https://maps.google.com/maps?q=32+rue+Mohamed+El+Amraoui+K%C3%A9nitra&amp;z=16&amp;output=embed"></iframe>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="faq" id="questions" aria-labelledby="t-faq">
+  <h2 id="t-faq">Questions fréquentes</h2>
+  <details>
+    <summary>Qui peut venir&nbsp;?</summary>
+    <p>Toute personne nouvellement arrivée à Kénitra, et ses amis. La rencontre est ouverte à toutes et à tous, sans distinction, dans le respect des origines, des convictions et des croyances de chacun.</p>
+  </details>
+  <details>
+    <summary>Je ne suis pas étudiant·e, je peux venir&nbsp;?</summary>
+    <p>Oui. Les ateliers parlent surtout d’intégration et d’opportunités, utiles à tous les nouveaux arrivants.</p>
+  </details>
+  <details>
+    <summary>Dois-je confirmer ma présence&nbsp;?</summary>
+    <p>Ce n’est pas une condition pour entrer, mais cela nous aide beaucoup à préparer le repas et les ateliers. Cela prend une minute, en bas de la page.</p>
+  </details>
+  <details>
+    <summary>Je ne connais personne, est-ce que ça ira&nbsp;?</summary>
+    <p>C’est justement pour toi. L’après-midi est pensée pour que chacun rencontre du monde, avec des jeux et des activités pour briser la glace.</p>
+  </details>
+  <details>
+    <summary>Comment fonctionne le cadeau&nbsp;?</summary>
+    <p>C’est un binôme : un ancien prépare un cadeau pour un nouveau. Les organisateurs forment les binômes, et le cadeau est remis le dimanche 13 décembre, au culte. Pour en recevoir un, coche « oui » dans le formulaire nouveau.</p>
+  </details>
+  <details>
+    <summary>Je suis ancien, l’Église peut-elle m’aider à financer le cadeau&nbsp;?</summary>
+    <p>Oui, l’Église peut subventionner le cadeau préparé par un ancien. Il suffit de cocher « oui » à la question sur la subvention dans le formulaire ancien. Les organisateurs te contacteront pour la suite.</p>
+  </details>
+  <details>
+    <summary>Dois-je venir aussi le dimanche&nbsp;?</summary>
+    <p>Les cadeaux sont remis au culte du dimanche 13 décembre. Indique dans le formulaire si tu seras là. Tu peux aussi venir le samedi uniquement.</p>
+  </details>
+  <details>
+    <summary>Comment trouver l’endroit&nbsp;?</summary>
+    <p>Nous sommes au 32 rue Mohamed El Amraoui à Kénitra. Le bouton « Ouvrir l’itinéraire » t’y emmène depuis ta position. Tu peux aussi nous écrire sur WhatsApp.</p>
+  </details>
+</section>
+
+<!-- ================= INVITER ================= -->
+<section class="invite" id="inviter" aria-labelledby="t-invite">
+  <h2 id="t-invite">Un nouveau que tu connais ? Invite-le.</h2>
+  <p class="lead-dark">Beaucoup de nouveaux ne savent pas encore qu’un endroit les attend. Un seul message de ta part peut changer leur premier mois à Kénitra. Que tu sois nouveau ou ancien, envoie-leur cette page.</p>
+  <blockquote class="preview" id="invite-preview"></blockquote>
+  <div class="cta-row">
+    <button class="btn" type="button" id="inv-wa">Envoyer sur WhatsApp</button>
+    <button class="btn btn-ghost" type="button" id="inv-copy">Copier le lien</button>
+    <button class="btn btn-ghost" type="button" id="inv-poster">Partager l’affiche</button>
+    <a class="btn btn-ghost" href="assets/img/affiche.jpg" download="affiche-weekend-des-nouveaux.jpg">Télécharger l’affiche</a>
+  </div>
+  <p class="form-status" id="inv-status" role="status" aria-live="polite"></p>
+</section>
+
+<!-- ================= FORMULAIRES ================= -->
+<section class="rsvp" id="confirmer" aria-labelledby="t-rsvp">
+  <div class="rsvp-card">
+    <div class="rsvp-intro">
+      <h2 id="t-rsvp">Je confirme ma présence</h2>
+      <p>Choisis ton cas : chacun a son petit formulaire.</p>
+      <div class="tabs" role="tablist" aria-label="Type de formulaire">
+        <button type="button" role="tab" id="tab-nouveau" aria-controls="panel-nouveau" aria-selected="true">
+          <b>Je suis nouveau·elle</b><span>Je confirme ma présence et je peux recevoir un cadeau</span>
+        </button>
+        <button type="button" role="tab" id="tab-ancien" aria-controls="panel-ancien" aria-selected="false" tabindex="-1">
+          <b>Je suis ancien·ne de l’EEAMK</b><span>Je prépare un cadeau pour un nouveau</span>
+        </button>
+      </div>
+      <p class="small">Tes réponses servent uniquement à organiser le weekend et à te joindre.</p>
+    </div>
+
+    <div class="rsvp-panels">
+
+      <!-- ===== NOUVEAU ===== -->
+      <div role="tabpanel" id="panel-nouveau" aria-labelledby="tab-nouveau">
+        <form id="form-nouveau" data-type="nouveau" novalidate>
+          <input type="hidden" name="type" value="nouveau">
+          <div class="field-row">
+            <div class="field"><label for="n-nom">Nom</label><input id="n-nom" name="nom" type="text" autocomplete="family-name" required maxlength="80"></div>
+            <div class="field"><label for="n-prenom">Prénom</label><input id="n-prenom" name="prenom" type="text" autocomplete="given-name" required maxlength="80"></div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="n-nat">Nationalité</label><input id="n-nat" name="nationalite" type="text" required maxlength="60" placeholder="Ex : Ivoirienne"></div>
+            <div class="field"><label for="n-form">Formation</label><input id="n-form" name="formation" type="text" list="formations" required maxlength="120" placeholder="Ex : ENSA, génie informatique"><datalist id="formations"></datalist></div>
+          </div>
+          <div class="field"><label for="n-wa">Numéro WhatsApp</label><input id="n-wa" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" required maxlength="25" placeholder="+212 6 00 00 00 00"></div>
+          <div class="field"><label for="n-att">Tes attentes</label><textarea id="n-att" name="attentes" rows="3" maxlength="600" placeholder="Qu’aimerais-tu trouver ou vivre ? Tu peux aussi signaler une allergie ou un régime."></textarea></div>
+
+          <fieldset class="choices" data-required>
+            <legend>Samedi 12 décembre, dès 13h00 : seras-tu là&nbsp;?</legend>
+            <label class="choice"><input type="radio" name="samedi" value="Oui"><span>Oui, je serai là</span></label>
+            <label class="choice"><input type="radio" name="samedi" value="Pas sûr(e)"><span>Pas encore sûr(e)</span></label>
+          </fieldset>
+          <fieldset class="choices" data-required>
+            <legend>Dimanche 13 décembre, au culte : seras-tu là&nbsp;?</legend>
+            <label class="choice"><input type="radio" name="dimanche" value="Oui"><span>Oui</span></label>
+            <label class="choice"><input type="radio" name="dimanche" value="Non"><span>Non</span></label>
+            <label class="choice"><input type="radio" name="dimanche" value="Pas sûr(e)"><span>Pas encore sûr(e)</span></label>
+          </fieldset>
+          <fieldset class="choices" data-required>
+            <legend>Veux-tu recevoir un cadeau préparé par un ancien&nbsp;?</legend>
+            <label class="choice"><input type="radio" name="cadeau" value="Oui"><span>Oui, avec plaisir</span></label>
+            <label class="choice"><input type="radio" name="cadeau" value="Non"><span>Non, merci</span></label>
+            <p class="hint">Le cadeau est remis le dimanche, au culte.</p>
+          </fieldset>
+
+          <div class="hp" aria-hidden="true"><label>Ne pas remplir <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+          <button class="btn btn-block" type="submit">Je confirme ma présence</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="success" hidden tabindex="-1" data-success="nouveau">
+          <h3 data-title>C’est noté, merci&nbsp;!</h3>
+          <p data-text>On t’attend samedi 12 décembre dès 13h00, au 32 rue Mohamed El Amraoui.</p>
+          <div class="cta-row">
+            <button class="btn" type="button" data-ics>Ajouter à mon agenda</button>
+            <a class="btn btn-ghost" data-map href="#" target="_blank" rel="noopener">Voir l’itinéraire</a>
+          </div>
+          <div class="pass-on">
+            <strong>Quelqu’un d’autre vient d’arriver&nbsp;?</strong>
+            <span>Envoie-lui l’invitation, il ne sait peut-être pas qu’on l’attend.</span>
+            <button class="btn" type="button" data-share>Inviter un ami</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== ANCIEN ===== -->
+      <div role="tabpanel" id="panel-ancien" aria-labelledby="tab-ancien" hidden>
+        <p class="panel-intro">Tu prépares un cadeau pour un nouveau. Un ancien, un nouveau : les organisateurs forment les binômes.</p>
+        <form id="form-ancien" data-type="ancien" novalidate>
+          <input type="hidden" name="type" value="ancien">
+          <div class="field-row">
+            <div class="field"><label for="a-nom">Nom</label><input id="a-nom" name="nom" type="text" autocomplete="family-name" required maxlength="80"></div>
+            <div class="field"><label for="a-prenom">Prénom</label><input id="a-prenom" name="prenom" type="text" autocomplete="given-name" required maxlength="80"></div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="a-nat">Nationalité</label><input id="a-nat" name="nationalite" type="text" required maxlength="60"></div>
+            <div class="field"><label for="a-anc">Ancien de l’EEAMK depuis</label>
+              <select id="a-anc" name="anciennete" required>
+                <option value="">Choisir</option>
+                <option>Plus d’1 an</option>
+                <option>Plus de 2 ans</option>
+                <option>Plus de 3 ans</option>
+                <option>Plus de 5 ans</option>
+                <option>Plus de 10 ans</option>
+              </select>
+            </div>
+          </div>
+          <div class="field"><label for="a-wa">Numéro WhatsApp</label><input id="a-wa" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" required maxlength="25" placeholder="+212 6 00 00 00 00"></div>
+          <div class="field"><label for="a-nc">Un nouveau que tu connais déjà ? <span class="opt">(facultatif)</span></label><input id="a-nc" name="nouveau_connu" type="text" maxlength="120" placeholder="Son nom, si tu veux lui préparer le cadeau"></div>
+
+          <fieldset class="choices" data-required>
+            <legend>Samedi 12 décembre, dès 13h00 : seras-tu là&nbsp;?</legend>
+            <label class="choice"><input type="radio" name="samedi" value="Oui"><span>Oui, je serai là</span></label>
+            <label class="choice"><input type="radio" name="samedi" value="Pas sûr(e)"><span>Pas encore sûr(e)</span></label>
+          </fieldset>
+          <fieldset class="choices" data-required>
+            <legend>Dimanche 13 décembre, au culte : seras-tu là pour remettre le cadeau&nbsp;?</legend>
+            <label class="choice"><input type="radio" name="dimanche" value="Oui"><span>Oui</span></label>
+            <label class="choice"><input type="radio" name="dimanche" value="Non"><span>Non</span></label>
+            <label class="choice"><input type="radio" name="dimanche" value="Pas sûr(e)"><span>Pas encore sûr(e)</span></label>
+          </fieldset>
+          <fieldset class="choices" data-required>
+            <legend>Souhaites-tu une subvention de l’Église pour le cadeau&nbsp;?</legend>
+            <label class="choice"><input type="radio" name="subvention" value="Oui"><span>Oui</span></label>
+            <label class="choice"><input type="radio" name="subvention" value="Non"><span>Non</span></label>
+            <p class="hint">L’Église peut subventionner le cadeau. Les organisateurs te contacteront pour la suite.</p>
+          </fieldset>
+
+          <div class="hp" aria-hidden="true"><label>Ne pas remplir <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+          <button class="btn btn-block" type="submit">Je prépare un cadeau</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="success" hidden tabindex="-1" data-success="ancien">
+          <h3 data-title>Merci pour ta générosité&nbsp;!</h3>
+          <p data-text>Les organisateurs te contactent sur WhatsApp pour te présenter ton nouveau.</p>
+          <div class="cta-row">
+            <button class="btn" type="button" data-ics>Ajouter à mon agenda</button>
+            <a class="btn btn-ghost" data-map href="#" target="_blank" rel="noopener">Voir l’itinéraire</a>
+          </div>
+          <div class="pass-on">
+            <strong>Connais-tu un nouveau&nbsp;?</strong>
+            <span>Invite-le à venir : plus il y a de nouveaux, plus il y a de cadeaux à offrir.</span>
+            <button class="btn" type="button" data-share>Inviter un nouveau</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <img src="assets/img/logo.png" alt="" width="48" height="48">
+  <div>
+    <strong>Église Évangélique au Maroc, paroisse de Kénitra</strong>
+    <span id="foot-addr">32 rue Mohamed El Amraoui, Kénitra</span>
+  </div>
+  <div class="social" id="social"></div>
+</footer>
+
+<button class="fab" type="button" id="fab" data-share hidden>Inviter quelqu’un</button>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
